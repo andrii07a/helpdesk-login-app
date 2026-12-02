@@ -1,0 +1,40 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #212529;
+  background: #f3f6fb;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background: #f3f6fb;
+}
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  background: radial-gradient(ellipse at top, #e5efff 0%, #f3f6fb 65%);
+}
+
+.login-card {
+  width: min(100%, 440px);
+  border-radius: 1rem;
+}
+
+.login-mark {
+  width: 3.5rem;
+  height: 3.5rem;
+  display: grid;
+  place-items: center;
+  margin: 0 auto;
+  border-radius: 1rem;
+  background: #0d6efd;
+  color: white;
+  font-size: 1.75rem;
+  font-weight: 700;
+}
